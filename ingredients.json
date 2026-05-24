@@ -1,0 +1,313 @@
+{
+  "_README": {
+    "note": "Edit coordinates [x, y] to match your screen resolution.",
+    "primary": "Where to click the ingredient on the TABLE",
+    "refill": "Where to click to refill/restock (null if not needed)",
+    "template": "Path to a small PNG icon screenshot used for order-panel detection",
+    "color_hint": "[R, G, B] dominant color used as a fast fallback matcher",
+    "HOW_TO_ADD": "Run: python tea_bot.py --capture  for the interactive wizard"
+  },
+  "tea": {
+    "template": "templates\\tea.png",
+    "primary": [
+      1766,
+      1190
+    ],
+    "refill": [
+      1764,
+      1316
+    ],
+    "color_hint": [
+      180,
+      183,
+      130
+    ]
+  },
+  "coffee": {
+    "template": "templates\\coffee.png",
+    "primary": [
+      2012,
+      821
+    ],
+    "refill": [
+      2196,
+      745
+    ],
+    "color_hint": [
+      162,
+      132,
+      111
+    ]
+  },
+  "red_nut": {
+    "template": "templates\\red_nut.png",
+    "primary": [
+      397,
+      1222
+    ],
+    "refill": [
+      386,
+      1345
+    ],
+    "color_hint": [
+      198,
+      151,
+      132
+    ]
+  },
+  "nut": {
+    "template": "templates\\nut.png",
+    "primary": [
+      557,
+      1028
+    ],
+    "refill": [
+      400,
+      1009
+    ],
+    "color_hint": [
+      196,
+      160,
+      125
+    ]
+  },
+  "cherry_berry": {
+    "template": "templates\\cherry_berry.png",
+    "primary": [
+      613,
+      1239
+    ],
+    "refill": [
+      585,
+      1343
+    ],
+    "color_hint": [
+      188,
+      132,
+      123
+    ]
+  },
+  "hot": {
+    "template": "templates\\hot.png",
+    "primary": [
+      1780,
+      978
+    ],
+    "refill": null,
+    "color_hint": [
+      246,
+      163,
+      128
+    ]
+  },
+  "eggroll": {
+    "template": "templates\\eggroll.png",
+    "primary": [
+      1272,
+      978
+    ],
+    "refill": null,
+    "color_hint": [
+      217,
+      169,
+      178
+    ]
+  },
+  "cream": {
+    "template": "templates\\cream.png",
+    "primary": [
+      1826,
+      733
+    ],
+    "refill": null,
+    "color_hint": [
+      158,
+      133,
+      116
+    ]
+  },
+  "cold": {
+    "template": "templates\\cold.png",
+    "primary": [
+      1999,
+      974
+    ],
+    "refill": null,
+    "color_hint": [
+      157,
+      162,
+      212
+    ]
+  },
+  "tiramasu": {
+    "template": "templates\\tiramasu.png",
+    "primary": [
+      1035,
+      987
+    ],
+    "refill": null,
+    "color_hint": [
+      182,
+      118,
+      79
+    ]
+  },
+  "water": {
+    "template": "templates\\water.png",
+    "primary": [
+      2180,
+      978
+    ],
+    "refill": null,
+    "color_hint": [
+      166,
+      185,
+      196
+    ]
+  },
+  "rice_wine": {
+    "template": "templates\\rice_wine.png",
+    "primary": [
+      2195,
+      1191
+    ],
+    "refill": [
+      2198,
+      1365
+    ],
+    "color_hint": [
+      198,
+      186,
+      179
+    ]
+  },
+  "milk": {
+    "template": "templates\\milk.png",
+    "primary": [
+      1541,
+      1198
+    ],
+    "refill": [
+      1537,
+      1355
+    ],
+    "color_hint": [
+      162,
+      157,
+      162
+    ]
+  },
+  "grapefruit": {
+    "template": "templates\\grapefruit.png",
+    "primary": [
+      829,
+      1233
+    ],
+    "refill": [
+      813,
+      1357
+    ],
+    "color_hint": [
+      213,
+      190,
+      101
+    ]
+  },
+  "jelly": {
+    "template": "templates\\jelly.png",
+    "primary": [
+      759,
+      1022
+    ],
+    "refill": null,
+    "color_hint": [
+      191,
+      183,
+      168
+    ]
+  },
+  "flower": {
+    "template": "templates\\flower.png",
+    "primary": [
+      1041,
+      1227
+    ],
+    "refill": [
+      1029,
+      1345
+    ],
+    "color_hint": [
+      156,
+      116,
+      177
+    ]
+  },
+  "strawberry_cheesecake": {
+    "template": "templates\\strawberry_cheesecake.png",
+    "primary": [
+      1528,
+      982
+    ],
+    "refill": null,
+    "color_hint": [
+      222,
+      176,
+      138
+    ]
+  },
+  "honey": {
+    "template": "templates\\honey.png",
+    "primary": [
+      1628,
+      724
+    ],
+    "refill": null,
+    "color_hint": [
+      212,
+      156,
+      105
+    ]
+  },
+  "cheese": {
+    "template": "templates\\cheese.png",
+    "primary": [
+      528,
+      824
+    ],
+    "refill": null,
+    "color_hint": [
+      214,
+      174,
+      105
+    ]
+  },
+  "ginger": {
+    "template": "templates\\ginger.png",
+    "primary": [
+      1992,
+      1192
+    ],
+    "refill": [
+      1994,
+      1360
+    ],
+    "color_hint": [
+      185,
+      156,
+      57
+    ]
+  },
+  "cotton_candy": {
+    "template": "templates\\cotton_candy.png",
+    "primary": [
+      824,
+      838
+    ],
+    "refill": null,
+    "color_hint": [
+      230,
+      182,
+      182
+    ]
+  }
+}
